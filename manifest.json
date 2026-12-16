@@ -1,0 +1,34 @@
+{
+  "name": "No Brake Life: 2D",
+  "saga": "No Brake Life",
+  "version": "0.5.2",
+  "build": 4,
+  "studio": "Khyros Studio",
+  "author": "DhaaankMK",
+  "engine": "Python 3.10+ / pygame 2",
+  "entry": "main.py",
+  "license": "LICENSE.txt",
+  "links": {
+    "github": "https://github.com/DhaaankMK/No-Brake-Life",
+    "discord": "https://discord.gg/EfJBGYjY3a"
+  },
+  "protagonist": "Reze",
+  "languages": [
+    "pt-BR",
+    "en"
+  ],
+  "files": {
+    "launcher": "main.py",
+    "code": "No Brake Life/Main",
+    "content": "No Brake Life/Content",
+    "data": "No Brake Life/Data/npcs.db",
+    "assets": {
+      "icon": "No Brake Life/Assets/Img",
+      "pixel_art": "No Brake Life/Assets/Pixel-Arts",
+      "characters": "No Brake Life/Assets/Pixel-Arts/Personagens",
+      "sfx": "No Brake Life/Assets/SFX"
+    },
+    "saves": "No Brake Life/Saves",
+    "docs": "Docs"
+  }
+}

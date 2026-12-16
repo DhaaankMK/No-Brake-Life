@@ -1,0 +1,3 @@
+# Dependencias do No Brake Life: 2D (instaladas automaticamente na 1a execucao)
+pygame>=2.5.0
+numpy>=1.24
